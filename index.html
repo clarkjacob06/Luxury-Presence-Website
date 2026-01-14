@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,42 +8,43 @@
     <link href='https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css' rel='stylesheet'>
     <title>Marci Metzger Home Page</title>
 </head>
+
 <body>
 
-<section class="section1">
-    <div class="wrapper">
-        <div class="shadowBackground"></div>
+    <section class="section1">
+        <div class="wrapper">
+            <div class="shadowBackground"></div>
 
-        <div class="topBarContainer">
-            <img src="assets/logo.png" alt="" class="logo">
+            <div class="topBarContainer">
+                <img src="assets/logo.png" alt="" class="logo">
 
-            <div class="menuButtonContainer">
-                <i class='bxr  bx-menu-close menuButton'></i>
+                <div class="menuButtonContainer">
+                    <i class='bxr  bx-menu-close menuButton'></i>
+                </div>
+
+                <div class="miniBar">
+                    <ul>
+                        <li>Home</li>
+                        <li>Listing</li>
+                        <li>Let's move</li>
+                        <li>About us</li>
+                    </ul>
+                </div>
             </div>
-            
-            <div class="miniBar">
-                <ul>
-                    <li>Home</li>
-                    <li>Listing</li>
-                    <li>Let's move</li>
-                    <li>About us</li>
-                </ul>
+
+            <div class="headerContainer">
+                <h1>Pahrump Realtor</h1>
+                <p>MARCI METZGER FROM THE RIDGE REALTY GROUP</p>
+
+                <div class="callButton">
+                    <p>CALL NOW</p>
+                    <i class='bxr  bxs-phone'></i>
+                </div>
             </div>
+
+            <img src="assets/profile.webp" alt="" class="profilePic">
         </div>
-
-        <div class="headerContainer">
-            <h1>Pahrump Realtor</h1>
-            <p>MARCI METZGER FROM THE RIDGE REALTY GROUP</p>
-
-            <div class="callButton">
-                <p>CALL NOW</p>
-                <i class='bxr  bxs-phone'></i>
-            </div>
-        </div>
-
-        <img src="assets/profile.webp" alt="" class="profilePic">
-    </div>
-</section>
+    </section>
 
     <section class="section2">
         <div class="wrapper">
@@ -59,33 +61,105 @@
             <div class="textContainer">
                 <div class="textWrapper">
                     <h1>
-                        <i class='bxr  bx-medal-star-alt-2'></i> 
+                        <i class='bxr  bx-medal-star-alt-2'></i>
                         TOP RESIDENTIAL SALES LAST 5 YEARS
                     </h1>
-                    <p>We helped nearly 90 clients in 2021, and closed 28.5 million in sales! Our team works hard everyday to grow and learn, so that we may continue to excel in our market. Our clients deserve our best, & we want to make sure our best is better every year.</p>
+                    <p>We helped nearly 90 clients in 2021, and closed 28.5 million in sales! Our team works hard
+                        everyday
+                        to grow and learn, so that we may continue to excel in our market. Our clients deserve our best,
+                        &
+                        we want to make sure our best is better every year.</p>
                 </div>
 
                 <div class="textWrapper">
                     <h1>
-                        <i class='bxr  bx-people-handshake'></i> 
-                       DON'T JUST LIST IT
+                        <i class='bxr  bx-people-handshake'></i>
+                        DON'T JUST LIST IT
                     </h1>
-                    <p>Get it SOLD! We exhaust every avenue to ensure our listings are at the fingertips of every possible buyer, getting you top dollar for your home.</p>
+                    <p>Get it SOLD! We exhaust every avenue to ensure our listings are at the fingertips of every
+                        possible
+                        buyer, getting you top dollar for your home.</p>
                 </div>
 
                 <div class="textWrapper">
                     <h1>
-                        <i class='bxr  bx-handshake'></i> 
+                        <i class='bxr  bx-handshake'></i>
                         GUIDE TO BUYERS
                     </h1>
-                    <p>Nobody knows the market like we do. Enjoy having a pro at your service. Market analysis, upgrades lists, contractors on speed dial, & more!</p>
+                    <p>Nobody knows the market like we do. Enjoy having a pro at your service. Market analysis, upgrades
+                        lists, contractors on speed dial, & more!</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <section class="section3">
+        <div class="wrapper">
+            <h1>Find your dream home</h1>
 
-    <section class="section3"></section>
+            <div class="form">
+                <img src="assets/section3-bg.webp" alt="">
+
+                <div class="inputContainer">
+                    <h1></h1>
+
+                    <div class="inputWrapper">
+                        <select name="Location" data-name="location">
+                            <option value="" selected hidden>Location</option>
+                        </select>
+
+                        <select name="Type" data-name="type">
+                            <option value="" selected hidden>Type</option>
+                        </select>
+
+                        <select name="Sort by" data-name="sort">
+                            <option value="" selected hidden>Sort by</option>
+                            <option value="">Newest</option>
+                            <option value="">Oldest</option>
+                            <option value="">Least Expensive to Most</option>
+                            <option value="">Most Expensive to Least</option>
+                            <option value="">Bedrooms (Low to High)</option>
+                            <option value="">Bedrooms (High to Low)</option>
+                            <option value="">Bathrooms (Low to High)</option>
+                            <option value="">Bathrooms (High to Low)</option>
+                        </select>
+
+                        <select name="Bedrooms" data-name="bed">
+                            <option value="" selected hidden>Bedrooms</option>
+                            <option value="">Any Number</option>
+                            <option value="">Studio</option>
+                            <option value="">1+</option>
+                            <option value="">2+</option>
+                            <option value="">3+</option>
+                            <option value="">4+</option>
+                            <option value="">5+</option>
+                            <option value="">6+</option>
+                        </select>
+
+                        <select name="Bathrooms" data-name="bath">
+                            <option value="" selected hidden>Baths</option>
+                            <option value="">Any Number</option>
+                            <option value="">Studio</option>
+                            <option value="">1+</option>
+                            <option value="">2+</option>
+                            <option value="">3+</option>
+                            <option value="">4+</option>
+                            <option value="">5+</option>
+                            <option value="">6+</option>
+                        </select>
+
+                        <div class="minMaxContainer">
+                            <input type="text" placeholder="Minimum Price" data-name="max">
+                            -
+                            <input type="text" placeholder="Maximun Price" data-name="min">
+                        </div>
+                    </div>
+
+                    <div class="searchButton">Search Now</div>
+                </div>
+            </div>
+        </div>
+    </section>
     <section class="section4"></section>
     <section class="section5"></section>
     <section class="section6"></section>
@@ -93,4 +167,5 @@
 </body>
 
 <script src="script.js"></script>
+
 </html>
